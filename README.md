@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=220&section=header&text=Hey%2C%20I'm%20Aswin%20%F0%9F%91%8B&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Building%20things%20that%20scale&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Header" />
+  <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=220&section=header&text=Hey%2C%20I'm%20Aswin%20%F0%9F%91%8B&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Building%20things%20that%20scale&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Header" /></picture>
 </p>
 
 <p align="center">
@@ -118,14 +118,14 @@ class Aswin extends Developer
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
+  <picture><img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" /></picture>
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+  <picture><img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" /></picture>
+  <picture><img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" /></picture>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aswin-02&theme=tokyonight&hide_border=true&background=1a1b27" width="70%" alt="GitHub streak" />
+  <picture><img src="https://streak-stats.demolab.com?user=aswin-02&theme=tokyonight&hide_border=true&background=1a1b27" width="70%" alt="GitHub streak" /></picture>
 </p>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
@@ -139,5 +139,5 @@ class Aswin extends Developer
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" />
+  <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" /></picture>
 </p>
