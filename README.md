@@ -1,35 +1,143 @@
-# 👋 Hey there, I'm Aswin!
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=220&section=header&text=Hey%2C%20I'm%20Aswin%20%F0%9F%91%8B&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Building%20things%20that%20scale&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Header" />
+</p>
 
-> Full Stack Developer • Building things that scale
+<p align="center">
+  <a href="https://github.com/aswin-02">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=70A5FD&center=true&vCenter=true&width=620&lines=Laravel+%2B+React+%2F+Next.js+developer;Building+AI-powered+apps+with+LLMs;Clean+architecture.+Bulletproof+APIs.;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/aswin05"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aswinvijay325@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-### 🛠️ Tech Stack
-- **Languages:** PHP, Java, JavaScript, SQL
-- **Backend:** Laravel, REST APIs, Queue Jobs & Caching
-- **Frontend:** React, Bootstrap, Tailwind CSS
-- **Database:** MySQL, Mongodb
-- **Tools:** Git, Postman, Linux, AWS, cPanel, VSCode
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="" /> About Me
 
----
+```php
+<?php
 
-### 🌱 Currently Growing
-- Diving deeper into Laravel internals & design patterns
-- Exploring microservices and API-first architecture
-- Experimenting with AI integrations using LLMs
+class Aswin extends Developer
+{
+    public string $role     = 'Full Stack Developer';
+    public array  $stack    = ['Laravel', 'React', 'Next.js', 'TypeScript'];
+    public array  $learning = ['Laravel internals', 'Design patterns', 'Microservices', 'LLM integrations'];
+    public array  $openTo   = ['SaaS tools', 'Dashboards', 'ERP-style systems', 'React + Laravel apps'];
 
----
+    public function motto(): string
+    {
+        return 'Clean architecture. Bulletproof APIs.';
+    }
+}
+```
 
-### 👯 Looking to Collaborate On
-- Full stack web apps (React + Laravel combo)
-- SaaS tools, dashboards, and ERP-style systems
-- Anything that demands clean architecture and bulletproof APIs
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+## 🛠️ Tech Stack
 
----
+<table align="center">
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,java,js,ts,py" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,spring" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" alt="Databases" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,vercel,linux,git,postman,vscode" alt="Tools" /></td>
+  </tr>
+</table>
 
-### 📫 How to Reach Me
-- [LinkedIn](https://www.linkedin.com/in/aswin05) 
-- Email: `aswinvijay325@gmail.com`
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+## 🚀 Featured Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/aswin-02/ai-inventory">AI Inventory</a></h3>
+      <p>Manage assets and inventory by chatting with AI. Assign equipment, check stock and report damage in plain English.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logo=openai&logoColor=white" alt="OpenRouter" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>☁️ <a href="https://github.com/aswin-02/T-Drive">T-Drive</a></h3>
+      <p>Cloud storage and file-sharing app inspired by Google Drive: secure uploads, sharing and a fine-grained permission system.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖤 <a href="https://github.com/aswin-02/NO-VOID">NO//VOID</a></h3>
+      <p>Streetwear brand site with a bold neo-brutalist design, editorial layouts and immersive animations.</p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <br /><br />
+      <a href="https://no-void.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/aswin-02/ATELIER-NOR">ATELIER NOR</a></h3>
+      <p>Architecture and interior design studio site with a clean editorial style and subtle animations.</p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <br /><br />
+      <a href="https://atelier-nor-beige.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+    </td>
+  </tr>
+</table>
 
+<details>
+  <summary><b>✨ More things I've built (click to expand)</b></summary>
+  <br />
+
+| Project | What it is | Stack |
+|---|---|---|
+| [TeleChat](https://github.com/aswin-02/telechat) | Telegram bot for AI chats via OpenRouter | Python |
+| [Orbiq](https://github.com/aswin-02/Orbiq) · [live](https://orbiq-digital-solutions.vercel.app) | Digital solutions agency website | Next.js, TypeScript |
+| [Habit Tracker](https://github.com/aswin-02/habit-tracker) · [live](https://habit-tracker-jade-seven.vercel.app) | Track daily habits and streaks | TypeScript |
+| [Smooth Slider](https://github.com/aswin-02/smooth-slider) · [live](https://smooth-slider-theta.vercel.app) | Buttery-smooth slider component | JavaScript |
+| [Spring Auth Boiler](https://github.com/aswin-02/spring-auth-boiler) | Authentication starter for Spring Boot | Java, Spring |
+| [MyTube](https://github.com/aswin-02/MyTube) | Video app | Java |
+
+</details>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aswin-02&theme=tokyonight&hide_border=true&background=1a1b27" width="70%" alt="GitHub streak" />
+</p>
+
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aswin-02/aswin-02/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aswin-02/aswin-02/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/aswin-02/aswin-02/output/github-snake-dark.svg" alt="Snake eating my contributions" />
+  </picture>
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" />
+</p>
