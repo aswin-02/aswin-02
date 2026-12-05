@@ -4,9 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aswin-02">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=70A5FD&center=true&vCenter=true&width=620&lines=Laravel+%2B+React+%2F+Next.js+developer;Building+AI-powered+apps+with+LLMs;Clean+architecture.+Bulletproof+APIs.;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=70A5FD&center=true&vCenter=true&width=620&lines=Laravel+%2B+React+%2F+Next.js+developer;Building+AI-powered+apps+with+LLMs;Clean+architecture.+Bulletproof+APIs.;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" /></picture>
 </p>
 
 <p align="center">
@@ -15,7 +13,7 @@
 </p>
 
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="" /> About Me
+## <picture><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="" /></picture> About Me
 
 ```php
 <?php
@@ -40,23 +38,23 @@ class Aswin extends Developer
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=php,java,js,ts,py" alt="Languages" /></td>
+    <td><picture><img src="https://skillicons.dev/icons?i=php,java,js,ts,py" alt="Languages" /></picture></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=laravel,spring" alt="Backend" /></td>
+    <td><picture><img src="https://skillicons.dev/icons?i=laravel,spring" alt="Backend" /></picture></td>
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" alt="Frontend" /></td>
+    <td><picture><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" alt="Frontend" /></picture></td>
   </tr>
   <tr>
     <td align="center"><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" alt="Databases" /></td>
+    <td><picture><img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" alt="Databases" /></picture></td>
   </tr>
   <tr>
     <td align="center"><b>Cloud &amp; Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,vercel,linux,git,postman,vscode" alt="Tools" /></td>
+    <td><picture><img src="https://skillicons.dev/icons?i=aws,vercel,linux,git,postman,vscode" alt="Tools" /></picture></td>
   </tr>
 </table>
 
@@ -68,31 +66,31 @@ class Aswin extends Developer
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/aswin-02/ai-inventory">AI Inventory</a></h3>
       <p>Manage assets and inventory by chatting with AI. Assign equipment, check stock and report damage in plain English.</p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logo=openai&logoColor=white" alt="OpenRouter" />
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+      <picture><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /></picture>
+      <picture><img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logo=openai&logoColor=white" alt="OpenRouter" /></picture>
+      <picture><img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" /></picture>
     </td>
     <td width="50%" valign="top">
       <h3>☁️ <a href="https://github.com/aswin-02/T-Drive">T-Drive</a></h3>
       <p>Cloud storage and file-sharing app inspired by Google Drive: secure uploads, sharing and a fine-grained permission system.</p>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <picture><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /></picture>
+      <picture><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></picture>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🖤 <a href="https://github.com/aswin-02/NO-VOID">NO//VOID</a></h3>
       <p>Streetwear brand site with a bold neo-brutalist design, editorial layouts and immersive animations.</p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <picture><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /></picture>
+      <picture><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></picture>
       <br /><br />
       <a href="https://no-void.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏛️ <a href="https://github.com/aswin-02/ATELIER-NOR">ATELIER NOR</a></h3>
       <p>Architecture and interior design studio site with a clean editorial style and subtle animations.</p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <picture><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /></picture>
+      <picture><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></picture>
       <br /><br />
       <a href="https://atelier-nor-beige.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
     </td>
