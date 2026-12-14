@@ -87,12 +87,13 @@ class Aswin extends Developer
       <a href="https://no-void.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/aswin-02/ATELIER-NOR">ATELIER NOR</a></h3>
-      <p>Architecture and interior design studio site with a clean editorial style and subtle animations.</p>
-      <picture><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /></picture>
+      <h3>🫧 <a href="https://github.com/aswin-02/fluid-glass-component">Fluid Glass Component</a></h3>
+      <p>React 19 UI controls and layout primitives for translucent interfaces with CSS fallback and WebGL optical refraction.</p>
+      <picture><img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" /></picture>
       <picture><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></picture>
+      <picture><img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" /></picture>
       <br /><br />
-      <a href="https://atelier-nor-beige.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://www.npmjs.com/package/fluid-glass-component"><img src="https://img.shields.io/badge/npm_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm package" /></a>
     </td>
   </tr>
 </table>
